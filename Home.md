@@ -1,1 +1,24 @@
-Welcome to the IPW-2627i-LEIRT31D wiki!
+## ISEL - Introdução à Programação na Web
+### LEIRT31D - Inverno de 2026/2027
+Aulas de Introdução à Programação na Web turma LEIRT31D no inverno de 2026/2027
+
+* [Sumários](Sumários)
+* [Avaliação](Avaliação)
+* [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
+
+#### Comunicação
+* [Discord]()
+* [Moodle@ISEL PI-Geral]()
+* [Moodle@ISEL PI-LEIC32D]()
+
+## Docente
+
+Filipe Freitas
+
+#### Horário
+
+Dia      | Horas         | Sala
+-------- | --------------| ------
+3ª feira | 17:00 - 18:30 | E.1.07
+4ª feira | 15:30 - 18:30 | LS4
+
