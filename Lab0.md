@@ -282,9 +282,9 @@ By the end of this lab, you should be able to explain:
 
 Before creating the JavaScript program, install Node.js on your computer.
 
-### Task
 
-Download and install Node.js from the official website:
+
+### 1. Download and install Node.js from the official website:
 
 [Node.js Downloads](https://nodejs.org/en/download/?utm_source=chatgpt.com)
 
@@ -308,7 +308,7 @@ Node.js is a JavaScript runtime that allows you to execute JavaScript programs o
 
 In this lab, you will use Node.js to run a simple JavaScript program from the command line. This introduces the basic workflow of creating source code, running it locally, and then tracking it with Git.
 
-### Create a JavaScript Program
+### 2. Create a JavaScript Program
 
 Inside your `lab01-git` folder, create a file named:
 
@@ -334,7 +334,7 @@ The expected output is:
 Hello World
 ```
 
-### Add the JavaScript Program to Git
+### 3. Add the JavaScript Program to Git
 
 Check the repository status:
 
