@@ -1,4 +1,4 @@
-# Lab 01 - Git Basics
+Git Basics
 
 ## Goal
 
