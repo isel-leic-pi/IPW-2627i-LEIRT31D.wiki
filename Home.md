@@ -9,7 +9,7 @@ Aulas de Introdução à Programação na Web turma LEIRT31D no inverno de 2026/
 #### Comunicação
 * [Discord]()
 * [Moodle@ISEL PI-Geral]()
-* [Moodle@ISEL PI-LEIC32D]()
+* [Moodle@ISEL PI-LEIRT31D]()
 
 ## Docente
 
