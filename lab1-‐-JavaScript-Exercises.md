@@ -1,4 +1,4 @@
-# Lab 02 - JavaScript Exercises
+# Lab 01 - JavaScript Exercises
 
 Implement the following functions:
 
