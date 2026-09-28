@@ -1,6 +1,6 @@
 # Asynchronous Programming – Promises
 
-## 1 File System with Promises (Node.js)
+## Exercise 1 - File System with Promises (Node.js)
 
 Using the Node.js **Promises API** for file access, complete the tasks described below.
 
@@ -10,7 +10,7 @@ You must implement **two separate functions**, each with a clear and well-define
 
 Implement a function called **`readAndFilter()`** that does the following:
 
-1. Reads the [liga.json](https://github.com/isel-leic-pi/IPW-2627i-LEIRT31D/blob/main/json/liga.json) file using `fs.promises.readFile`.
+1. Reads the [liga.json](https://github.com/isel-leic-ipw/APW-2627i-LEIC32D/blob/main/json/liga.json) file using `fs.promises.readFile`.
 2. Parses the file contents from JSON into a JavaScript object or array using the `JSON.parse` function.
 3. Filters the teams and returns only those whose number of goals scored (**`goals`**) is **greater than 10**.
 4. Returns the filtered array.
