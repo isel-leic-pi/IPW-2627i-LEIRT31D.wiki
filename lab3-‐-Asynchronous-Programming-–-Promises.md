@@ -1,6 +1,6 @@
-# 2. Asynchronous Programming – Promises
+# Asynchronous Programming – Promises
 
-## 2.1 File System with Promises (Node.js)
+## 1 File System with Promises (Node.js)
 
 Using the Node.js **Promises API** for file access, complete the tasks described below.
 
@@ -58,7 +58,7 @@ containing only the teams that scored more than 10 goals.
 ]
 ```
 
-## Exercise 2.2 - Fetch API (Node.js)
+## Exercise 2 - Fetch API (Node.js)
 
 Using the **Fetch API**, write a program that retrieves information about animated movies from a web API and saves the titles of all movies to a local JSON file.
 
