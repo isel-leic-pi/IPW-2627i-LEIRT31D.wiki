@@ -1,5 +1,5 @@
 <div style="text-align: center">
-  Instituto Superior de Engenharia de Lisboa
+ Instituto Superior de Engenharia de Lisboa
   <div style="font-size: 80%">
   Bachelor in Computer Science and Computer Engineering
   <br>Bachelor in Informatics, Networks and Telecommunications Engineering
