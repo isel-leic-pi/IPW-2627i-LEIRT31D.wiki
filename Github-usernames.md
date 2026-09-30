@@ -27,7 +27,7 @@
 | 52800 | Afonso de Oliveira Raquel Rita | afonsorita03 |
 | 52833 | Bernardo Simsim | simsim123467 |
 | 52852 | Inês Sofia Guerreiro Ribeiro | |
-| 52894 | Rafael dos Santos Bandola | |
+| 52894 | Rafael dos Santos Bandola | rafaelbandola |
 | 52906 | Manuel Ricardo Marques Isidoro | |
 | 52993 | André Miguel Pedraes Rego | |
 | 53001 | Andre Filipe Sousa Lopes Pinho | AndreFilipePinho |
