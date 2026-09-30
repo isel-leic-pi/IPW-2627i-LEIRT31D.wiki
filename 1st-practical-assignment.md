@@ -4,7 +4,7 @@
   Bachelor in Computer Science and Computer Engineering
   <br>Bachelor in Informatics, Networks and Telecommunications Engineering
   </div>
-  Web Programming and Architecture
+  Web Programming and Architecture/ Introduction to Web Programming
   <br/>
   Winter Semester of 2026/2027 – <b> 1st practical assignment</b>
 </div>
