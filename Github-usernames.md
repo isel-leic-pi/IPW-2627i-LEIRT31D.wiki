@@ -24,7 +24,7 @@
 | 52723 | André Dias Amoras | otoas |
 | 52725 | Ernesto Miguel de Matos Sena | |
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
-| 52800 | Afonso de Oliveira Raquel Rita | |
+| 52800 | Afonso de Oliveira Raquel Rita | afonsorita03 |
 | 52833 | Bernardo Simsim | simsim123467 |
 | 52852 | Inês Sofia Guerreiro Ribeiro | |
 | 52894 | Rafael dos Santos Bandola | |
