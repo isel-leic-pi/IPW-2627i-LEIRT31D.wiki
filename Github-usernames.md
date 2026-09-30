@@ -31,7 +31,7 @@
 | 52906 | Manuel Ricardo Marques Isidoro | |
 | 52993 | André Miguel Pedraes Rego | |
 | 53001 | Andre Filipe Sousa Lopes Pinho | |
-| 53867 | Tomás Assunção Brito | |
+| 53867 | Tomás Assunção Brito |TomasBrito04|
 | 53914 | Alice Ataíde de Matos Leite | |
 | 54026 | Edgar Alexandre Machado Pinto | |
 | 54069 | Guilherme Borges Martins | |
