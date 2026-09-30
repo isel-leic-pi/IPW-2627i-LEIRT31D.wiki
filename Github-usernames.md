@@ -26,7 +26,7 @@
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
 | 52800 | Afonso de Oliveira Raquel Rita | afonsorita03 |
 | 52833 | Bernardo Simsim | simsim123467 |
-| 52852 | Inês Sofia Guerreiro Ribeiro | |
+| 52852 | Inês Sofia Guerreiro Ribeiro | InesRibeiro00 |
 | 52894 | Rafael dos Santos Bandola | rafaelbandola |
 | 52906 | Manuel Ricardo Marques Isidoro | |
 | 52993 | André Miguel Pedraes Rego | |
