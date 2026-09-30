@@ -6,7 +6,7 @@
 | 48862 | Gabriel Sousa Aguilar Margalho Pires | |
 | 49009 | Hélio César Lopes Moura | |
 | 50856 | Inês Martins dos Santos | |
-| 50868 | Nuno Miguel Sequeira Duarte | |
+| 50868 | Nuno Miguel Sequeira Duarte | nuduart3 |
 | 51112 | Pedro Miguel Cabral de Pina | |
 | 51530 | Francisco Simões Pereira | |
 | 51865 | João Pedro Fortes Martins | |
