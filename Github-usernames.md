@@ -20,7 +20,7 @@
 | 52638 | Gonçalo Veríssimo de Figueiredo | |
 | 52652 | Eva Fernandes Soares | |
 | 52667 | Diogo da Cunha Assunção | didocassuncao-star |
-| 52694 | Francisco Malveiro Vinhas | |
+| 52694 | Francisco Malveiro Vinhas | kikovinhas-dotcom |
 | 52723 | André Dias Amoras | otoas |
 | 52725 | Ernesto Miguel de Matos Sena | |
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
