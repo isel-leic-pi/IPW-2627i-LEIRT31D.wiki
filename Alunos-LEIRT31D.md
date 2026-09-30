@@ -19,7 +19,7 @@
 | 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | ✅ Presente / ❌ Faltou |
 | 52583 | Afonso Martim Pissarra Oliveira Neves | ✅ Presente / ❌ Faltou |
 | 52632 | Gonçalo Ribeiro e Silva | ✅ Presente / ❌ Faltou |
-| 52638 | Gonçalo Veríssimo de Figueiredo | ✅ Presente / ❌ Faltou |
+| 52638 | Gonçalo Veríssimo de Figueiredo | ✅ Presente |
 | 52641 | Francisco Duarte Martinho Almeirão e Moreira de Araújo | ✅ Presente / ❌ Faltou |
 | 52652 | Eva Fernandes Soares | ✅ Presente / ❌ Faltou |
 | 52667 | Diogo da Cunha Assunção | ✅ Presente / ❌ Faltou |
@@ -34,18 +34,18 @@
 | 52894 | Rafael dos Santos Bandola | ✅ Presente / ❌ Faltou |
 | 52903 | Daniel Costa Gato | ✅ Presente / ❌ Faltou |
 | 52906 | Manuel Ricardo Marques Isidoro | ✅ Presente / ❌ Faltou |
-| 52993 | André Miguel Pedraes Rego | ✅ Presente / ❌ Faltou |
+| 52993 | André Miguel Pedraes Rego | ✅ Presente |
 | 53001 | Andre Filipe Sousa Lopes Pinho | ✅ Presente |
 | 53112 | Simão da Silva Correia | ✅ Presente / ❌ Faltou |
 | 53624 | Manuel dos Reis Camilo Costa Camoesas | ✅ Presente / ❌ Faltou |
 | 53685 | Carlos Evandro Canuto Martins | ✅ Presente / ❌ Faltou |
-| 53867 | Tomás Assunção Brito | ✅ Presente / ❌ Faltou |
+| 53867 | Tomás Assunção Brito | ✅ Presente |
 | 53914 | Alice Ataíde de Matos Leite | ✅ Presente / ❌ Faltou |
 | 54015 | Frederico Soares Jacinto Boaventura Talefe | ✅ Presente / ❌ Faltou |
 | 54026 | Edgar Alexandre Machado Pinto | ✅ Presente / ❌ Faltou |
-| 54069 | Guilherme Borges Martins | ✅ Presente / ❌ Faltou |
+| 54069 | Guilherme Borges Martins | ✅ Presente |
 | 54082 | Tomás André Santos Moura | ✅ Presente / ❌ Faltou |
 | 54087 | Martim Alves Ribeiro | ✅ Presente / ❌ Faltou |
-| 54112 | Tiago Calhorda Arrojado | ✅ Presente / ❌ Faltou |
+| 54112 | Tiago Calhorda Arrojado | ✅ Presente |
 | 54127 | João Paulino Caeiro | ✅ Presente / ❌ Faltou |
 | 54157 | Duarte Fabio Bernardes Clerigo | ✅ Presente / ❌ Faltou |
