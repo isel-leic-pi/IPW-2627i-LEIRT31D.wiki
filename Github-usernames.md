@@ -1,7 +1,7 @@
 | Nº | Nome | Username GitHub |
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
-| 47589 | Tomás Mateus dos Santos | |
+| 47589 | Tomás Mateus dos Santos | Kywerfa |
 | 48708 | Gustavo Faria | GustavoFaria-git |
 | 48862 | Gabriel Sousa Aguilar Margalho Pires |gapires09|
 | 49009 | Hélio César Lopes Moura | A49009-HM | 
