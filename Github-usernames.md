@@ -17,7 +17,7 @@
 | 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | caiagua |
 | 52583 | Afonso Martim Pissarra Oliveira Neves | nevemito |
 | 52632 | Gonçalo Ribeiro e Silva | GSilva13968 |
-| 52638 | Gonçalo Veríssimo de Figueiredo | |
+| 52638 | Gonçalo Veríssimo de Figueiredo | Sagno321  |
 | 52652 | Eva Fernandes Soares | EvaSoares52652 |
 | 52667 | Diogo da Cunha Assunção | didocassuncao-star |
 | 52694 | Francisco Malveiro Vinhas | kikovinhas-dotcom |
