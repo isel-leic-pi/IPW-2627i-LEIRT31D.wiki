@@ -2,7 +2,7 @@
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
 | 47589 | Tomás Mateus dos Santos | |
-| 48708 | Gustavo Faria | |
+| 48708 | Gustavo Faria | GustavoFaria-git |
 | 48862 | Gabriel Sousa Aguilar Margalho Pires | |
 | 49009 | Hélio César Lopes Moura | |
 | 50856 | Inês Martins dos Santos | |
