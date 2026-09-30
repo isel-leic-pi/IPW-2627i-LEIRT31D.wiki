@@ -11,7 +11,7 @@
 | 51530 | Francisco Simões Pereira | FranciscoSimoesPereira |
 | 51865 | João Pedro Fortes Martins | |
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
-| 52084 | João Tomás Ferreira Martins | | joaomartins5373 |
+| 52084 | João Tomás Ferreira Martins | |
 | 52573 | Miguel Ângelo Gaspar Raposo | | migur20
 | 52578 | Yasmin Benedita N Botche | |
 | 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | caiagua |
@@ -28,7 +28,7 @@
 | 52833 | Bernardo Simsim | simsim123467 |
 | 52852 | Inês Sofia Guerreiro Ribeiro | InesRibeiro00 |
 | 52894 | Rafael dos Santos Bandola | rafaelbandola |
-| 52906 | Manuel Ricardo Marques Isidoro | |
+| 52906 | Manuel Ricardo Marques Isidoro | Fest656 |
 | 52993 | André Miguel Pedraes Rego | XxdefaltxX |
 | 53001 | Andre Filipe Sousa Lopes Pinho | AndreFilipePinho |
 | 53867 | Tomás Assunção Brito |TomasBrito04|
