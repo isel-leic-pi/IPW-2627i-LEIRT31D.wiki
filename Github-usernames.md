@@ -22,7 +22,7 @@
 | 52667 | Diogo da Cunha Assunção | didocassuncao-star |
 | 52694 | Francisco Malveiro Vinhas | kikovinhas-dotcom |
 | 52723 | André Dias Amoras | otoas |
-| 52725 | Ernesto Miguel de Matos Sena | |
+| 52725 | Ernesto Miguel de Matos Sena | ernestosena04 |
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
 | 52800 | Afonso de Oliveira Raquel Rita | afonsorita03 |
 | 52833 | Bernardo Simsim | simsim123467 |
