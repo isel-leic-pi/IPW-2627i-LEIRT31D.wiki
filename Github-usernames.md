@@ -12,7 +12,7 @@
 | 51865 | João Pedro Fortes Martins | |
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
 | 52084 | João Tomás Ferreira Martins | |
-| 52573 | Miguel Ângelo Gaspar Raposo | |
+| 52573 | Miguel Ângelo Gaspar Raposo | | migur20
 | 52578 | Yasmin Benedita N Botche | |
 | 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | |
 | 52583 | Afonso Martim Pissarra Oliveira Neves | |
@@ -33,7 +33,7 @@
 | 53001 | Andre Filipe Sousa Lopes Pinho | AndreFilipePinho |
 | 53867 | Tomás Assunção Brito |TomasBrito04|
 | 53914 | Alice Ataíde de Matos Leite | |
-| 54026 | Edgar Alexandre Machado Pinto | |
+| 54026 | Edgar Alexandre Machado Pinto | | pintoedgar433-code
 | 54069 | Guilherme Borges Martins | |
 | 54112 | Tiago Calhorda Arrojado | Arrojado1 |
 | 54127 | João Paulino Caeiro | |
