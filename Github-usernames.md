@@ -10,7 +10,7 @@
 | 51112 | Pedro Miguel Cabral de Pina | |
 | 51530 | Francisco Simões Pereira | |
 | 51865 | João Pedro Fortes Martins | |
-| 52011 | Rita Piçarra Carvalheira | |
+| 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
 | 52084 | João Tomás Ferreira Martins | |
 | 52573 | Miguel Ângelo Gaspar Raposo | |
 | 52578 | Yasmin Benedita N Botche | |
@@ -21,7 +21,7 @@
 | 52652 | Eva Fernandes Soares | |
 | 52667 | Diogo da Cunha Assunção | |
 | 52694 | Francisco Malveiro Vinhas | |
-| 52723 | André Dias Amoras | otoas |
+| 52723 | André Dias Amoras | |
 | 52725 | Ernesto Miguel de Matos Sena | |
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
 | 52800 | Afonso de Oliveira Raquel Rita | |
