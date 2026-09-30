@@ -12,7 +12,7 @@
 | 51505 | Diogo Filipe Bobezes Ribeiro Silva | ✅ Presente / ❌ Faltou |
 | 51530 | Francisco Simões Pereira | ✅ Presente / ❌ Faltou |
 | 51865 | João Pedro Fortes Martins | ✅ Presente / ❌ Faltou |
-| 52011 | Rita Piçarra Carvalheira | ✅ Presente |
+| 52011 | Rita Piçarra Carvalheira | ✅ Presente / ❌ Faltou |
 | 52084 | João Tomás Ferreira Martins | ✅ Presente / ❌ Faltou |
 | 52573 | Miguel Ângelo Gaspar Raposo | ✅ Presente / ❌ Faltou |
 | 52578 | Yasmin Benedita N Botche | ✅ Presente / ❌ Faltou |
@@ -24,15 +24,28 @@
 | 52652 | Eva Fernandes Soares | ✅ Presente / ❌ Faltou |
 | 52667 | Diogo da Cunha Assunção | ✅ Presente / ❌ Faltou |
 | 52694 | Francisco Malveiro Vinhas | ✅ Presente / ❌ Faltou |
-| 52723 | André Dias Amoras | ✅ Presente |
+| 52723 | André Dias Amoras | ✅ Presente / ❌ Faltou |
 | 52725 | Ernesto Miguel de Matos Sena | ✅ Presente / ❌ Faltou |
-| 52746 | Tomás Matos Rodrigues | ✅ Presente |
+| 52746 | Tomás Matos Rodrigues | ✅ Presente / ❌ Faltou |
 | 52798 | Lourenço Fétal Matias | ✅ Presente / ❌ Faltou |
 | 52799 | Mádálin Rosca | ✅ Presente / ❌ Faltou |
 | 52800 | Afonso de Oliveira Raquel Rita | ✅ Presente / ❌ Faltou |
 | 52852 | Inês Sofia Guerreiro Ribeiro | ✅ Presente / ❌ Faltou |
 | 52894 | Rafael dos Santos Bandola | ✅ Presente / ❌ Faltou |
-| 52903 | Daniel Costa Gato | ✅ Presente / ❌ Fal |
+| 52903 | Daniel Costa Gato | ✅ Presente / ❌ Faltou |
 | 52906 | Manuel Ricardo Marques Isidoro | ✅ Presente / ❌ Faltou |
-| 52993 | André Miguel Pedraes Rego | ✅ Presente |
-| 53001 | Andre Filipe Sousa Lopes Pinho | ✅ Presente |
+| 52993 | André Miguel Pedraes Rego | ✅ Presente / ❌ Faltou |
+| 53001 | Andre Filipe Sousa Lopes Pinho | ✅ Presente / ❌ Faltou |
+| 53112 | Simão da Silva Correia | ✅ Presente / ❌ Faltou |
+| 53624 | Manuel dos Reis Camilo Costa Camoesas | ✅ Presente / ❌ Faltou |
+| 53685 | Carlos Evandro Canuto Martins | ✅ Presente / ❌ Faltou |
+| 53867 | Tomás Assunção Brito | ✅ Presente / ❌ Faltou |
+| 53914 | Alice Ataíde de Matos Leite | ✅ Presente / ❌ Faltou |
+| 54015 | Frederico Soares Jacinto Boaventura Talefe | ✅ Presente / ❌ Faltou |
+| 54026 | Edgar Alexandre Machado Pinto | ✅ Presente / ❌ Faltou |
+| 54069 | Guilherme Borges Martins | ✅ Presente / ❌ Faltou |
+| 54082 | Tomás André Santos Moura | ✅ Presente / ❌ Faltou |
+| 54087 | Martim Alves Ribeiro | ✅ Presente / ❌ Faltou |
+| 54112 | Tiago Calhorda Arrojado | ✅ Presente / ❌ Faltou |
+| 54127 | João Paulino Caeiro | ✅ Presente / ❌ Faltou |
+| 54157 | Duarte Fabio Bernardes Clerigo | ✅ Presente / ❌ Faltou |
