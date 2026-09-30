@@ -29,7 +29,7 @@
 | 52852 | Inês Sofia Guerreiro Ribeiro | InesRibeiro00 |
 | 52894 | Rafael dos Santos Bandola | rafaelbandola |
 | 52906 | Manuel Ricardo Marques Isidoro | |
-| 52993 | André Miguel Pedraes Rego | |
+| 52993 | André Miguel Pedraes Rego | XxdefaltxX |
 | 53001 | Andre Filipe Sousa Lopes Pinho | AndreFilipePinho |
 | 53867 | Tomás Assunção Brito |TomasBrito04|
 | 53914 | Alice Ataíde de Matos Leite | |
