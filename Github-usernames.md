@@ -5,7 +5,7 @@
 | 48708 | Gustavo Faria | GustavoFaria-git |
 | 48862 | Gabriel Sousa Aguilar Margalho Pires |gapires09|
 | 49009 | Hélio César Lopes Moura | |
-| 50856 | Inês Martins dos Santos | ineessss |
+| 50856 | Inês Martins dos Santos | |
 | 50868 | Nuno Miguel Sequeira Duarte | nuduart3 |
 | 51112 | Pedro Miguel Cabral de Pina | |
 | 51530 | Francisco Simões Pereira | |
@@ -25,7 +25,7 @@
 | 52725 | Ernesto Miguel de Matos Sena | |
 | 52746 | Tomás Matos Rodrigues | TomasRodrigues11 |
 | 52800 | Afonso de Oliveira Raquel Rita | |
-| 52833 | Bernardo Simsim | |
+| 52833 | Bernardo Simsim | simsim123467 |
 | 52852 | Inês Sofia Guerreiro Ribeiro | |
 | 52894 | Rafael dos Santos Bandola | |
 | 52906 | Manuel Ricardo Marques Isidoro | |
