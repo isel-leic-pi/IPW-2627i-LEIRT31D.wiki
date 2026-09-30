@@ -7,7 +7,7 @@
 | 49009 | Hélio César Lopes Moura | A49009-HM | 
 | 50856 | Inês Martins dos Santos | |
 | 50868 | Nuno Miguel Sequeira Duarte | nuduart3 |
-| 51112 | Pedro Miguel Cabral de Pina | |
+| 51112 | Pedro Miguel Cabral de Pina | PedroMiguelJr|
 | 51530 | Francisco Simões Pereira | FranciscoSimoesPereira |
 | 51865 | João Pedro Fortes Martins | |
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
