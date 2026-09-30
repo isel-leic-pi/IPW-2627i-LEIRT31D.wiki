@@ -1,0 +1,39 @@
+| Nº | Nome | Username GitHub |
+|---:|---|---|
+| 11111 | Aluno Exemplo | useraluno |
+| 47589 | Tomás Mateus dos Santos | |
+| 48708 | Gustavo Faria | |
+| 48862 | Gabriel Sousa Aguilar Margalho Pires | |
+| 49009 | Hélio César Lopes Moura | |
+| 50856 | Inês Martins dos Santos | |
+| 50868 | Nuno Miguel Sequeira Duarte | |
+| 51112 | Pedro Miguel Cabral de Pina | |
+| 51530 | Francisco Simões Pereira | |
+| 51865 | João Pedro Fortes Martins | |
+| 52011 | Rita Piçarra Carvalheira | |
+| 52084 | João Tomás Ferreira Martins | |
+| 52573 | Miguel Ângelo Gaspar Raposo | |
+| 52578 | Yasmin Benedita N Botche | |
+| 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | |
+| 52583 | Afonso Martim Pissarra Oliveira Neves | |
+| 52632 | Gonçalo Ribeiro e Silva | |
+| 52638 | Gonçalo Veríssimo de Figueiredo | |
+| 52652 | Eva Fernandes Soares | |
+| 52667 | Diogo da Cunha Assunção | |
+| 52694 | Francisco Malveiro Vinhas | |
+| 52723 | André Dias Amoras | |
+| 52725 | Ernesto Miguel de Matos Sena | |
+| 52746 | Tomás Matos Rodrigues | |
+| 52800 | Afonso de Oliveira Raquel Rita | |
+| 52833 | Bernardo Simsim | |
+| 52852 | Inês Sofia Guerreiro Ribeiro | |
+| 52894 | Rafael dos Santos Bandola | |
+| 52906 | Manuel Ricardo Marques Isidoro | |
+| 52993 | André Miguel Pedraes Rego | |
+| 53001 | Andre Filipe Sousa Lopes Pinho | |
+| 53867 | Tomás Assunção Brito | |
+| 53914 | Alice Ataíde de Matos Leite | |
+| 54026 | Edgar Alexandre Machado Pinto | |
+| 54069 | Guilherme Borges Martins | |
+| 54112 | Tiago Calhorda Arrojado | |
+| 54127 | João Paulino Caeiro | |
