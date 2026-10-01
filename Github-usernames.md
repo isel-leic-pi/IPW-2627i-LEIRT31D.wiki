@@ -8,6 +8,7 @@
 | 50856 | Inês Martins dos Santos | |
 | 50868 | Nuno Miguel Sequeira Duarte | nuduart3 |
 | 51112 | Pedro Miguel Cabral de Pina | PedroMiguelJr|
+| 51505 | Diogo Filipe Bobezes Ribeiro Silva | Mavelote |
 | 51530 | Francisco Simões Pereira | FranciscoSimoesPereira |
 | 51865 | João Pedro Fortes Martins | |
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
