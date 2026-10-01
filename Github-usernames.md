@@ -2,6 +2,7 @@
 |---:|---|---|
 | 11111 | Aluno Exemplo | useraluno |
 | 47589 | Tomás Mateus dos Santos | Kywerfa |
+| 47654 | Pedro Afonso Assis Vaz | Pedvaz2012 |
 | 48708 | Gustavo Faria | GustavoFaria-git |
 | 48862 | Gabriel Sousa Aguilar Margalho Pires |gapires09|
 | 49009 | Hélio César Lopes Moura | A49009-HM | 
