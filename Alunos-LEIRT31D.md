@@ -28,7 +28,7 @@
 | 52725 | Ernesto Miguel de Matos Sena | ✅ Presente |
 | 52746 | Tomás Matos Rodrigues | ✅ Presente |
 | 52798 | Lourenço Fétal Matias | ✅ Presente / ❌ Faltou |
-| 52799 | Mádálin Rosca | ✅ Presente / ❌ Faltou |
+| 52799 | Mádálin Rosca | ✅ Presente |
 | 52800 | Afonso de Oliveira Raquel Rita | ✅ Presente |
 | 52852 | Inês Sofia Guerreiro Ribeiro | ✅ Presente |
 | 52894 | Rafael dos Santos Bandola | ✅ Presente  |
@@ -36,7 +36,7 @@
 | 52906 | Manuel Ricardo Marques Isidoro | ✅ Presente |
 | 52993 | André Miguel Pedraes Rego | ✅ Presente |
 | 53001 | Andre Filipe Sousa Lopes Pinho | ✅ Presente |
-| 53112 | Simão da Silva Correia | ✅ Presente / ❌ Faltou |
+| 53112 | Simão da Silva Correia | ✅ Presente |
 | 53624 | Manuel dos Reis Camilo Costa Camoesas | ✅ Presente / ❌ Faltou |
 | 53685 | Carlos Evandro Canuto Martins | ✅ Presente / ❌ Faltou |
 | 53867 | Tomás Assunção Brito | ✅ Presente |
