@@ -42,3 +42,5 @@
 | 54069 | Guilherme Borges Martins | Risk-07 |
 | 54112 | Tiago Calhorda Arrojado | Arrojado1 |
 | 54127 | João Paulino Caeiro | JoaoCaeir0 |
+| 52799 | Mádálin Rosca | madalinrosca05 |
+| 53112 | Simão da Silva Correia | Simao-C |
