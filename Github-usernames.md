@@ -21,6 +21,7 @@
 | 52583 | Afonso Martim Pissarra Oliveira Neves | nevemito |
 | 52632 | Gonçalo Ribeiro e Silva | GSilva13968 |
 | 52638 | Gonçalo Veríssimo de Figueiredo | Sagno321  |
+| 52641 | Francisco Duarte Martinho Almeirão e Moreira de Araújo | franciscoarauj0 |
 | 52652 | Eva Fernandes Soares | EvaSoares52652 |
 | 52667 | Diogo da Cunha Assunção | didocassuncao-star |
 | 52694 | Francisco Malveiro Vinhas | kikovinhas-dotcom |
