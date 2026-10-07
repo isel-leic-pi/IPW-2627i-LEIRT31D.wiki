@@ -15,7 +15,7 @@
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
 | 52084 | João Tomás Ferreira Martins | joaomartins5373 |
 | 52573 | Miguel Ângelo Gaspar Raposo | migur20 |
-| 52578 | Yasmin Benedita N Botche | |
+| 52578 | Yasmin Benedita N Botche | ynbotche-prog |
 | 52580 | Gonçalo Físico Venâncio Madeira Cai-Água | caiagua |
 | 52583 | Afonso Martim Pissarra Oliveira Neves | nevemito |
 | 52632 | Gonçalo Ribeiro e Silva | GSilva13968 |
@@ -43,3 +43,5 @@
 | 54127 | João Paulino Caeiro | JoaoCaeir0 |
 | 52799 | Mádálin Rosca | madalinrosca05 |
 | 53112 | Simão da Silva Correia | Simao-C |
+| 52798 | Lourenço Fétal Matias | lourencomatias |
+| 51040 | Gonçalo Vieira da Silva Almeida | GoncaloAlmeida26 |
