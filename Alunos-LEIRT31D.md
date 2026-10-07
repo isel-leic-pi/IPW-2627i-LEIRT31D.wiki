@@ -3,13 +3,13 @@
 | 47589 | Tomás Mateus dos Santos | ✅ Presente |
 | 48862 | Gabriel Sousa Aguilar Margalho Pires | ✅ Presente |
 | 49009 | Hélio César Lopes Moura | ✅ Presente  |
-| 49829 | Sérgio Alexandre Vinhas Matias | ✅ Presente / ❌ Faltou |
+| 49829 | Sérgio Alexandre Vinhas Matias | ✅ Presente |
 | 50856 | Inês Martins dos Santos | ✅ Presente  |
 | 50868 | Nuno Miguel Sequeira Duarte | ✅ Presente |
 | 51025 | Miguel Alexandre da Silva Cardoso | ✅ Presente / ❌ Faltou |
-| 51040 | Gonçalo Vieira da Silva Almeida | ✅ Presente / ❌ Faltou |
+| 51040 | Gonçalo Vieira da Silva Almeida | ✅ Presente |
 | 51112 | Pedro Miguel Cabral de Pina | ✅ Presente  |
-| 51505 | Diogo Filipe Bobezes Ribeiro Silva | ✅ Presente / ❌ Faltou |
+| 51505 | Diogo Filipe Bobezes Ribeiro Silva | ✅ Presente |
 | 51530 | Francisco Simões Pereira | ✅ Presente |
 | 51865 | João Pedro Fortes Martins | ✅ Presente |
 | 52011 | Rita Piçarra Carvalheira | ✅ Presente |
@@ -20,19 +20,19 @@
 | 52583 | Afonso Martim Pissarra Oliveira Neves | ✅ Presente |
 | 52632 | Gonçalo Ribeiro e Silva | ✅ Presente |
 | 52638 | Gonçalo Veríssimo de Figueiredo | ✅ Presente |
-| 52641 | Francisco Duarte Martinho Almeirão e Moreira de Araújo | ✅ Presente / ❌ Faltou |
+| 52641 | Francisco Duarte Martinho Almeirão e Moreira de Araújo | ✅ Presente |
 | 52652 | Eva Fernandes Soares | ✅ Presente |
 | 52667 | Diogo da Cunha Assunção | ✅ Presente  |
 | 52694 | Francisco Malveiro Vinhas | ✅ Presente  |
 | 52723 | André Dias Amoras | ✅ Presente |
 | 52725 | Ernesto Miguel de Matos Sena | ✅ Presente |
 | 52746 | Tomás Matos Rodrigues | ✅ Presente |
-| 52798 | Lourenço Fétal Matias | ✅ Presente / ❌ Faltou |
+| 52798 | Lourenço Fétal Matias | ✅ Presente |
 | 52799 | Mádálin Rosca | ✅ Presente |
 | 52800 | Afonso de Oliveira Raquel Rita | ✅ Presente |
 | 52852 | Inês Sofia Guerreiro Ribeiro | ✅ Presente |
 | 52894 | Rafael dos Santos Bandola | ✅ Presente  |
-| 52903 | Daniel Costa Gato | ✅ Presente / ❌ Faltou |
+| 52903 | Daniel Costa Gato | ✅ Presente |
 | 52906 | Manuel Ricardo Marques Isidoro | ✅ Presente |
 | 52993 | André Miguel Pedraes Rego | ✅ Presente |
 | 53001 | Andre Filipe Sousa Lopes Pinho | ✅ Presente |
