@@ -11,7 +11,7 @@
 | 51112 | Pedro Miguel Cabral de Pina | PedroMiguelJr|
 | 51505 | Diogo Filipe Bobezes Ribeiro Silva | Mavelote |
 | 51530 | Francisco Simões Pereira | FranciscoSimoesPereira |
-| 51865 | João Pedro Fortes Martins | |
+| 51865 | João Pedro Fortes Martins | JoaoPedro-Martins |
 | 52011 | Rita Piçarra Carvalheira | RitaCarvalheira |
 | 52084 | João Tomás Ferreira Martins | joaomartins5373 |
 | 52573 | Miguel Ângelo Gaspar Raposo | migur20 |
