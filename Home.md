@@ -2,6 +2,7 @@
 ### LEIRT31D - Inverno de 2026/2027
 Aulas de Introdução à Programação na Web turma LEIRT31D no inverno de 2026/2027
 
+* [1º Trabalho (individual)](1st-practical-assignment)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
