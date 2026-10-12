@@ -1,4 +1,4 @@
-# Apresentação (8-9-2025)
+# Apresentação (8-9-2026)
 
 - Apresentação da disciplina Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
@@ -11,14 +11,14 @@
 
 ---
 
-
-# Git, GitHub (9-9-2025)
+# Git, GitHub (10-9-2026)
 
 - Comandos - init, status, add, commit, push, pull 
+- Introdução ao Javascript e ao Node.js
 
 ---
 
-# Enquadramento da UC de IPW. Linguagem JavaScript (15-9-2025)
+# Enquadramento da UC de APW. Linguagem JavaScript (15-9-2026)
 
 - World Wide Web (WWW)
   - História
@@ -93,8 +93,9 @@
 
 ---
 
+# Javascript : Aula prática (17-9-2026)
 
-# Node.js: Introdução (22-9-2025)
+# Node.js: Introdução (24-9-2026)
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -117,7 +118,7 @@
      - npm run test
 ---
 
-# Node.js: Modelo assíncrono (22-9-2025)
+# Node.js: Modelo assíncrono (24-9-2026)
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
 - _Felix Geisendörfer_: “everything runs in parallel except your code.”
@@ -157,26 +158,13 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
 
-<!--
-
-
-# Linguagem JavaScript: Funções Continuação (17-9-2025)
+# Linguagem JavaScript: Funções Continuação (29-9-2025)
 
 - Higher-Order Functions
 
 - Função Construtora - Chamada realizada com o operador prefixo `new`
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
-
-- _Prototypes_
-  - O protótipo tem a semântica do padrão de desenho Prototype
-  - O protótipo serve de “modelo” à criação de novos objectos
-  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
-  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
-  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
-    - Primeiro procura no objecto uma propriedade com o nome igual
-    - Caso não encontre, então procura no prototype uma propriedade com esse nome
-prototype chain
 
 - 4 formas de chamar uma função:
   1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
@@ -195,85 +183,12 @@ prototype chain
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
 
-
-# Node.js: Introdução (23-9-2025)
-
-- Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
-
-- Node Package Manager (`npm`)
-  - É constituído por 3 componentes:
-    - [website](https://npmjs.com/)
-    - [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
-    - [Registry](https://docs.npmjs.com/misc/registry)
-  - npm CLI
-    - `npm init` -y - Cria um ficheiro package.json
-
-- ECMAScript Modules
-   - "type": "module" no ficheiro package.json
-
----
-- Testes unitários com a framework Mocha
-   - `npm install mocha chai --save-dev` - instala `mocha` e `chai` como dependência de desenvolvimento.
-  - Executar testes
-     - "scripts": { "test": "mocha"} no ficheiro package.json
-     - npm run test
----
-
-# Node.js: Modelo assíncrono (22-9-2025)
-
-- **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
-- _Felix Geisendörfer_: “everything runs in parallel except your code.”
-- Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
-- Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
-- Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
-- As operações de I/O usam técnicas **non-blocking**.
-
-Distinção entre os modelos:
-
-- single-threaded com IO bloqueante
-- _multi-threaded_
-- single-threaded com IO não-bloqueante assíncrono
-
-Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
-
-- Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
-- Exemplo de bloqueio da thread principal Node.js
-- _callback_ `(err, data) => {...}`
-
-- Modelos assíncronos:
-  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
-  2. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
-  3. `async` / `await` -- semelhante ao idioma síncrono.
-
-- Uma `Promise` pode:
-  - adicionar um callback a cada caso através de `.then()` ou `.catch()`
-  - ter um dos 3 estados: `pending`, `fulfilled `, ou  `rejected`
-
-- Exemplo de leitura dum ficheiro
-  - Modo assíncrono com callback
-  - Modo assíncrono com `Promise
-
-**Recursos**
- - [Mocha](https://mochajs.org)
- - [Chai](https://www.chaijs.com)
- - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
-
-
-# Node.js: Modelo assíncrono (24-9-2025)
+# Linguagem JavaScript: Funções Continuação (1-10-2026)
 
 - Revisão da aula anterior
-- Pedidos HTTP GET usando Promises 
+- Pedidos HTTP GET usando Promises   
 
-# Node.js: Modelo assíncrono (29-9-2025)
-
-- Revisão da aula anterior
-- Promise.resolve() e Promise.reject()
-- Fetch override
-- Modelos assíncronos:
-  - `async` / `await` - semelhante ao idioma síncrono.
-  
-
-# URIs e Protocolo HTTP (29-9-2025)
+# URIs e Protocolo HTTP (6-10-2025)
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -312,6 +227,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - 500, 502 e 504
 
 
+# Node.js: Modelo assíncrono (8-9-2025)
+
+- Promise.resolve() e Promise.reject()
+- Fetch override
+- Modelos assíncronos:
+  - `async` / `await` - semelhante ao idioma síncrono.
+
+<!--
 # Revisões (1-10-2025)
 
 # Aula Prática - Trabalho (6-10-2025)
@@ -670,8 +593,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
    - tasks-api.test.js
 
 # Aula prática (17-12-2025)
- 
- -->
+
 
 
   
+--!>
