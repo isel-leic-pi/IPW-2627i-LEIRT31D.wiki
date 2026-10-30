@@ -16,5 +16,6 @@ Edit an entry with the student numbers for your group, separated by commas.
 * g13 - 51505, 52084
 * g14 - 52906, 52903
 * g15 - 52694, 52667
+* g16 - 49009,
  
 ---
