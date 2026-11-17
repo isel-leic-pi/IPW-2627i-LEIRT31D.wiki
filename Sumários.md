@@ -188,7 +188,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Revisão da aula anterior
 - Pedidos HTTP GET usando Promises   
 
-# URIs e Protocolo HTTP (6-10-2025)
+# URIs e Protocolo HTTP (6-10-2026)
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -401,7 +401,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
 
-# Handlebars (11-11-2025)
+# Handlebars (10-11-2025)
 
 - npm install hbs
 - Handlebars templates
@@ -417,6 +417,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 **Recursos**
 
 [Handlebars](https://github.com/pillarjs/hbs)
+
+# Aula Prática (Remota) (10-11-2025)
 
    
 #  Injeção de dependências (17-11-2026)
