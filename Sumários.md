@@ -236,7 +236,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Função construtora de Promise
 
-# Módulo Express  (13-10-2025)
+# Módulo Express  (14-10-2026)
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -265,6 +265,165 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 **Recursos**
 
 - [Express](https://expressjs.com)
+
+
+
+# World Wide Web, URIs, Protocolo HTTP (Continuação) (20-10-2026)
+
+- _World Wide Web_
+  - Perspetiva Histórica
+  - Princípios da _World Wide Web_
+    - Identificação - URI
+    - Interação - HTTP
+    - Formatos - HTML, Json, Texto, etc.
+
+- Revisão sobre URIs
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  - Sintaxe de um pedido HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+    `\r\n`
+    - `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      - RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      - Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      - HTTP/1.1
+    - HeaderFields: Pares `<Name>: <Value>`
+      - Headers pedido: _Host_, _Accept_, Cookie, etc
+      - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+    - Corpo da pedido (aka. *body* or *payload*), caso exista
+
+- Sintaxe de uma resposta HTTP:
+  - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
+  - `[<HeaderFields>\r\n]+`
+  - Corpo da resposta (aka. *body* or *payload*), caso exista
+
+- Pedidos e resposta HTTP via _telnet_:
+  
+``` http
+    > set crlf
+    > open www.isel.pt 80
+    > uma vez crlf 
+    > GET / HTTP/1.1
+    > Host: www.isel.pt
+    > duas vezes crlf
+
+    HTTP/1.1 303 See Other
+    Content-Type: text/html; charset=UTF-8
+    Location: https://www.isel.pt/
+    Server: Microsoft-IIS/8.5
+    Date: Mon, 01 Nov 2021 17:48:58 GMT
+    Content-Length: 143
+
+    <head><title>Document Moved</title></head>
+    <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
+```
+
+- Demonstração de pedidos e resposta HTTP _browser_ e Rest Client;
+
+- Métodos HTTP 
+  - GET 
+  - PUT 
+  - DELETE 
+  - POST 
+
+- Classificação dos métodos HTTP:
+
+|Método   | Seguro   | Idempotente  |
+|---------|----------|--------------|
+| GET     |    v     |   v          | 
+| PUT     |          |   v          |
+| DELETE  |          |   v          |
+| POST    |          |              |
+
+- Seguro
+
+  _Request methods are considered “safe” if their defined semantics are essentially read-only; i.e., the client does not request, and does not expect, any state change on the origin server as a result of applying a safe method to a target resource._
+
+- Idempotente
+
+  _A request method is considered “idempotent” if the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request._
+
+- Headers
+  - Accept
+  - Content-type - text/html, text/plain, application/json, application/x-www-form-urlencoded, etc.
+  - Content-Length
+  - Authorizaton
+  - etc.
+---
+
+**Recursos**
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+# Desenho e implementação duma Web API (20/21-10-2026)
+
+- Desenho e documentação duma Web API para gestão de listas de compras
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - lists-webapi.js
+  - lists-services.js
+  - lists-data-mem.js
+- Implementação em memória - lists-data-mem.js
+
+# Continuação da implementação da Web API( 3-11-2026)
+  - Introdução de utilizadores
+  - Token Authentication
+
+# Continuação da implementação da Web API (4-11-2026)
+  - Tratamento de erros
+
+# Linguagem HTML (10-11-2026)
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura base de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+- Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
+
+# Handlebars (11-11-2025)
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo lists-web-site.js (2ª versão com handlebars)
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
+   
+#  Injeção de dependências (17-11-2026)
+- Implementação módulo lista-data-elastic.js  
+
+#  Aula prática (18-11-2026)
+
 
 
 <!--
@@ -400,12 +559,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Express](https://expressjs.com)
 
-# Módulo Express(continuação) e Promises(13-10-2025)
+# Módulo Express(continuação) e Promises(13-10-2026)
 
 - Função construtora Promise
 - Exercícios
 
-# ElasticSearch e Revisões sobre Promises (15-10-2025) 
+# ElasticSearch e Revisões sobre Promises (14-10-2026) 
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -434,7 +593,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
-# Express Middlewares (20-10-2025)
+# Express Middlewares (20-10-2026)
 
 - Exercicio 5 
 - _Middlewares_
@@ -447,7 +606,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
       - Invocar o _middleware_ seguinte
 
 
-# Desenho e implementação duma Web API (22-10-2025)
+# Desenho e implementação duma Web API (21-10-2026)
 
 - Desenho e documentação duma Web API para gestão de tarefas
 - Swagger
@@ -461,16 +620,16 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 # Aula prática (27-10-2025)
 
-# Continuação da implementação da Web API( 29-10-2025)
+# Continuação da implementação da Web API( 28-10-2026)
   - Introdução de utilizadores
   - Token Authentication
 
-# Continuação da implementação da Web API (3-11-2025)
+# Continuação da implementação da Web API (3-11-2026)
   - Tratamento de erros
    
-#  Aula prática para o trabalho (5-11-2025)
+#  Aula prática para o trabalho (4-11-2026)
 
-# Linguagem HTML (10-11-2025)
+# Linguagem HTML (10-11-2026)
 
 - _Hypertext Markup Language (HTML)_
   - Define a estrutura e significado (semântica) dos documentos
@@ -488,7 +647,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Implementação do módulo tasks-web-ui.js
 
-# Handlebars (12-11-2025)
+# Handlebars (12-11-2026)
 
 - npm install hbs
 - Handlebars templates
@@ -505,9 +664,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-# Aula prática (17-11-2025)
-
-# HTML Forms (19-11-2025)
+# Aula prática (18-11-2026)
+<!--
+# HTML Forms (18-11-2026)
 
 - HTML Forms
  - Content-Type: application/x-www-form-urlencoded
@@ -515,7 +674,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - Post/Redirect/Get - ver tasks-web-ui.js
  
 
-# Tasks - ElasticSearch (24-11-2025)
+# Tasks - ElasticSearch (24-11-2026)
 
 - Revisão ElasticSearch
 - tasks-api.test.js
