@@ -401,7 +401,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
 
-# Handlebars (10-11-2025)
+# Handlebars (10-11-2026)
 
 - npm install hbs
 - Handlebars templates
@@ -418,7 +418,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-# Aula Prática (Remota) (10-11-2025)
+# Aula Prática (Remota) (10-11-2026)
 
    
 #  Injeção de dependências (17-11-2026)
@@ -426,12 +426,277 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 #  Aula prática (18-11-2026)
 
+# Apresentação (8-9-2026)
+
+- Apresentação da disciplina Introdução à Programação na Web - IPW
+- Modo de funcionamento da UC
+- Moodle
+  - Informação institucional  
+  - Divulgação de Mensagens
+  - Publicação de notas
+- Regras de avaliação
+- Bibliografia
+
+---
+
+# Git, GitHub (10-9-2026)
+
+- Comandos - init, status, add, commit, push, pull 
+- Introdução ao Javascript e ao Node.js
+
+---
+
+# Enquadramento da UC de APW. Linguagem JavaScript (15-9-2026)
+
+- World Wide Web (WWW)
+  - História
+  - Arquitetura
+    - Cliente (*browser*)
+    - Servidor de hipertexto
+    - Protocolo de interação entre cliente e servidor (*Hypertext Transfer Protocol*)
+
+- Arquitetura Cliente <=> Servidor
+- Distinção entre tecnologias Web de cliente (browser) e servidor.
+  - Cliente: HTML, CSS, JavaScript
+  - Servidor: **Node.js**, PHP, Java, .NET, C/C++, etc.
+- Evolução histórica de IPW e crescendo da importância do Javascript. 
+- Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objetivo inicial de uma linguagem de scripting para o browser, até à versão EcmaScript 6
+
+- Análise das características da linguagem de programação Javascript:
+
+- Scopes:
+  - `let` e `const` – variáveis que **NÃO** podem ser usadas fora do bloco em que foram declaradas. _Temporal Dead Zone_
+  - `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.
+- Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
+- Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+- operador `typeof` 
+- Objetos
+  - Um **objeto** em JavaScript é um contentor de pares nome-valor!
+  - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
+  - **propriedades** são membros de um objeto que armazenam valores.
+  - Uma propriedade que armazena uma função é um **método**
+  - 2 sintaxes para acesso a propriedades:
+    - *Dot notation*: - `obj.propName`
+      - Apenas pode ser usada para acesso a propriedades com nomes que são identificadores válidos
+    - *Subscript notation*
+      - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
+      - Pode ser usada para acesso a propriedades cujo nome não é um identificador válido
+      - Chamar um método com nome dado por uma expressão: `obj[exp]()`
+  - Introspeção sobre objetos em Javascript  :
+    - Enumeração sobre nomes das propriedades  de um objeto – `for(let key in objRef)`
+- Arrays
+  - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
+  - Não são tipificados, logo são heterogéneos.
+  - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
+  - A principal diferença para os objetos é que têm uma propriedade length.
+---
+## Recursos
+
+[Eloquent Javascript - Capitulo 1](https://eloquentjavascript.net/01_values.html)
+
+[Eloquent Javascript - Capitulo 2](https://eloquentjavascript.net/02_program_structure.html)
+
+[Eloquent Javascript - Capitulo 4](https://eloquentjavascript.net/04_data.html)
 
 
-<!--
+# Linguagem JavaScript: Funções
+---
+
+- As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
+  - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+  - função com nome - declaração de função - e.g. `function foo()` {}
+- Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+- Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+- O número de argumentos, não tem que coincidir com o número de parâmetros
+- _Arrow Functions_
+- *Closure* de uma função:
+  - Criado um novo por cada invocação da função
+  - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis funções criadas nessa chamada
+
+---
+
+## Recursos
+
+[Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
+
+---
+
+# Javascript : Aula prática (17-9-2026)
+
+# Node.js: Introdução (24-9-2026)
+
+- Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+
+- Node Package Manager (`npm`)
+  - É constituído por 3 componentes:
+    - [website](https://npmjs.com/)
+    - [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
+    - [Registry](https://docs.npmjs.com/misc/registry)
+  - npm CLI
+    - `npm init` -y - Cria um ficheiro package.json
+
+- ECMAScript Modules
+   - "type": "module" no ficheiro package.json
+
+---
+- Testes unitários com a framework Mocha
+   - `npm install mocha chai --save-dev` - instala `mocha` e `chai` como dependência de desenvolvimento.
+  - Executar testes
+     - "scripts": { "test": "mocha"} no ficheiro package.json
+     - npm run test
+---
+
+# Node.js: Modelo assíncrono (24-9-2026)
+
+- **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
+- _Felix Geisendörfer_: “everything runs in parallel except your code.”
+- Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+- Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+- Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+- As operações de I/O usam técnicas **non-blocking**.
+
+Distinção entre os modelos:
+
+- single-threaded com IO bloqueante
+- _multi-threaded_
+- single-threaded com IO não-bloqueante assíncrono
+
+Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
+
+- Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+- Exemplo de bloqueio da thread principal Node.js
+- _callback_ `(err, data) => {...}`
+
+- Modelos assíncronos:
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  3. `async` / `await` -- semelhante ao idioma síncrono.
+
+- Uma `Promise` pode:
+  - adicionar um callback a cada caso através de `.then()` ou `.catch()`
+  - ter um dos 3 estados: `pending`, `fulfilled `, ou  `rejected`
+
+- Exemplo de leitura dum ficheiro
+  - Modo assíncrono com callback
+  - Modo assíncrono com `Promise
+
+**Recursos**
+ - [Mocha](https://mochajs.org)
+ - [Chai](https://www.chaijs.com)
+ - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
 
-# World Wide Web, URIs, Protocolo HTTP (Continuação) (8-10-2025)
+# Linguagem JavaScript: Funções Continuação (29-9-2026)
+
+- Higher-Order Functions
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objecto criado;
+  - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+
+- 4 formas de chamar uma função:
+  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+  4. com apply() ou call()
+
+- Modo `strict`
+
+---
+
+**Recursos**
+
+- [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
+- [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
+
+
+# Linguagem JavaScript: Funções Continuação (1-10-2026)
+
+- Revisão da aula anterior
+- Pedidos HTTP GET usando Promises   
+
+# URIs e Protocolo HTTP (6-10-2026)
+
+- URI (Uniform Resource Identifier) - Identificador único de um recurso
+  - URN (Uniform Resource Name) - Identifica o recurso por nome
+  - URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização
+
+- URL
+  - Sintaxe:
+
+  ``` url
+
+  URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+
+  ```
+
+---
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+
+- Demonstração de pedidos GET e resposta HTTP;
+
+- Gamas de códigos de estado HTTP:
+  - 1xx - Resposta informativa
+    - Mais relevantes: 100
+  - 2xx - Sucesso
+    - Mais relevantes: 200 e 201
+  - 3xx - Redirecionamento
+    - Mais relevantes: 301 e 302
+  - 4xx - Erro de cliente
+    - Mais relevantes: 400, 403 e 404
+  - 500 - Erro no servidor
+    - 500, 502 e 504
+
+
+# Node.js - Modelo Assíncrono (8-10-2026)
+  - `async` / `await` - semelhante ao idioma síncrono.
+  - Promise.resolve() e Promise.reject()
+  - Fetch override
+
+# Node.js - Modelo Assíncrono (13-10-2026)
+
+- Função construtora de Promise
+
+# Módulo Express  (14-10-2026)
+
+- Utilização do módulo 'express' para implementação de um servidor HTTP
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Routing_
+    - Determina como a aplicação responde a um pedido para um _endpoint_
+    - Registo de rotas/_endpoints_
+      - Método HTTP
+      - _path_
+      - _handler_ - função que é invocada quando há um pedido para a rota registada
+ 
+  - Passagem de parâmetros/dados por:
+    - _route parameters_
+    - query-string
+    - corpo do pedido
+
+  - Acesso ao corpo do pedido HTTP `req.body`
+    - É necessário um _middleware_ para cada `content-type`
+    - _Built-in middlewares_
+      - `express.static` - serve conteúdos estático
+      - `express.json` - _parsing_ de _payloads_ JSON
+      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+    - Para outros *content types* são necessários *middlewares* externos
+
+**Recursos**
+
+- [Express](https://expressjs.com)
+
+
+
+# World Wide Web, URIs, Protocolo HTTP (Continuação) (20-10-2026)
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -528,108 +793,23 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
+# Desenho e implementação duma Web API (20/21-10-2026)
 
-# Módulo Express e Promises (08-10-2025)
-
-- Promises - Promise.all 
-
-- Utilização do módulo 'express' para implementação de um servidor HTTP
-
-- Módulo Express:
-  - Módulo que disponibiliza uma *framework web* robusta e extensível
-  - _Routing_
-    - Determina como a aplicação responde a um pedido para um _endpoint_
-    - Registo de rotas/_endpoints_
-      - Método HTTP
-      - _path_
-      - _handler_ - função que é invocada quando há um pedido para a rota registada
- 
-  - Passagem de parâmetros/dados por:
-    - _route parameters_
-    - query-string
-    - corpo do pedido
-
-  - Acesso ao corpo do pedido HTTP `req.body`
-    - É necessário um _middleware_ para cada `content-type`
-    - _Built-in middlewares_
-      - `express.static` - serve conteúdos estático
-      - `express.json` - _parsing_ de _payloads_ JSON
-      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
-    - Para outros *content types* são necessários *middlewares* externos
-
-**Recursos**
-
-- [Express](https://expressjs.com)
-
-# Módulo Express(continuação) e Promises(13-10-2026)
-
-- Função construtora Promise
-- Exercícios
-
-# ElasticSearch e Revisões sobre Promises (14-10-2026) 
-
-- ElasticSearch - _schema-free_ + RESTful + NoSQL
-- ElasticSearch - Armazena e indexa documentos JSON via HTTP
-- _run_: `> elasticsearch`
-- RESTFull API
-- Elastic - Recursos = Documentos JSON
-- Documentos JSON URI = `elastic host``/``indice``/``type`
-   - `curl http://localhost:9200/_cat/indices` -- listar índices
-   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
-   - `curl http://localhost:9200/books` -- detalhes de um índice, e.g. `books`
-   - `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
-   - `curl http://localhost:9200/books/_doc/b01` -- detalhes de um documento com `_id` = `b01`
-- Manipular: 
-  - `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
-  - `curl -X DELETE http://localhost:9200/books` -- Apagar índice
-  - `curl -X DELETE http://localhost:9200/books/_doc/b01` -- Apagar o documento com `_id` = `b01`
-  - `curl -X POST` versus `PUT` para criar um documento.
-
-```curl
-> curl -X PUT --data '{ "name" : "Filipe" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc/b01
-> curl -X POST --data '{ "name" : "Joao" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc
-```
----
-
-**Recursos**
-
-- [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
-
-# Express Middlewares (20-10-2026)
-
-- Exercicio 5 
-- _Middlewares_
-    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
-    - função com o descritor `(req, resp, next) => void`
-    - Podem realizar as seguintes tarefas:
-      - Executar código
-      - Alterar os objetos `Request` e `Response`
-      - Terminar o pedido (enviando a resposta)
-      - Invocar o _middleware_ seguinte
-
-
-# Desenho e implementação duma Web API (21-10-2026)
-
-- Desenho e documentação duma Web API para gestão de tarefas
+- Desenho e documentação duma Web API para gestão de listas de compras
 - Swagger
 - Divisão nos módulos
   - server.js
-  - tasks-web-api.js
-  - tasks-services.js
-  - tasks-data-mem.js
-- Implementação em memória - tasks-data-mem.js
+  - lists-webapi.js
+  - lists-services.js
+  - lists-data-mem.js
+- Implementação em memória - lists-data-mem.js
 
-
-# Aula prática (27-10-2025)
-
-# Continuação da implementação da Web API( 28-10-2026)
+# Continuação da implementação da Web API( 3-11-2026)
   - Introdução de utilizadores
   - Token Authentication
 
-# Continuação da implementação da Web API (3-11-2026)
+# Continuação da implementação da Web API (4-11-2026)
   - Tratamento de erros
-   
-#  Aula prática para o trabalho (4-11-2026)
 
 # Linguagem HTML (10-11-2026)
 
@@ -647,9 +827,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
   - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
 
-- Implementação do módulo tasks-web-ui.js
+- Implementação do módulo lists-web-site.js (1ªversão sem handlebars)
 
-# Handlebars (12-11-2026)
+# Handlebars (10-11-2026)
 
 - npm install hbs
 - Handlebars templates
@@ -660,13 +840,19 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - `{{#if }} ...{{else }}`
   - Integração com Express - ver módulo server.js
 
-- Implementação do módulo tasks-web-ui.js
+- Implementação do módulo lists-web-site.js (2ª versão com handlebars)
 
 **Recursos**
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-# Aula prática (18-11-2026)
+# Aula Prática (Remota) (10-11-2026)
+
+   
+#  Injeção de dependências (17-11-2026)
+- Implementação módulo lista-data-elastic.js  
+
+#  Aula prática (18-11-2026)
 
 # HTML Forms (24-11-2026)
 
@@ -704,7 +890,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Cookies e Estado de sessão (9-12-2025)
+# Cookies e Estado de sessão (9-12-2026)
 
 - _Cookies_
    - Request header `Cookie`
@@ -738,6 +924,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
 # Aula prática (17-12-2026)
+
+
+
 
 <!--
 # JavaScript no browser e Handlebars Layout(15-12-2025)
