@@ -667,22 +667,19 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 [Handlebars](https://github.com/pillarjs/hbs)
 
 # Aula prática (18-11-2026)
-<!--
-# HTML Forms (18-11-2026)
+
+# HTML Forms (24-11-2026)
 
 - HTML Forms
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
- - Post/Redirect/Get - ver tasks-web-ui.js
+ - Post/Redirect/Get - ver lists-web-site.js
  
 
-# Tasks - ElasticSearch (24-11-2026)
-
-- Revisão ElasticSearch
-- tasks-api.test.js
+# Aula prática (25-11-2026)
 
 
-# Cascading Style Sheets (26-11-2025)
+# Cascading Style Sheets (2-12-2026)
 
 - `express.static` - serve conteúdos estático
 - _Cascading Style Sheets (CSS)_
@@ -697,7 +694,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - Descendentes: `p span`
     - Filhos: `p > span`
 - Bootstrap
-- Handlebars - layout.hbs e {{{body}}}
 
 **Recursos**
 
@@ -708,33 +704,16 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Cookies e Estado de sessão (3-12-2025)
+# Cookies e Estado de sessão (9-12-2025)
 
 - _Cookies_
    - Request header `Cookie`
    - Response header `Set-Cookie`
    - Atributos: `Expire`, `path`, etc.
-   - Módulo `cookie-parser`
-   - Exemplo de utilização de cookies - cesto de compras
-
-- Módulo _expressSession_
-   - Exemplo de utilização com o cesto de compras
+   - Exemplo de utilização de cookies - cesto de compras/login na aplicação das listas de compras
 
 
-# Módulo Passport (3-12-2025)
-
-- Passport middlewares
-   - `passport.initialize()`
-   - `passport.session()`
-
-- Functions
-  - login and logout
-  - serialize and deserialize
-
-- Exemplo de uso do passport
-
-
-# JavaScript no browser. Document Object Model (10-12-2025)
+# JavaScript no browser. Document Object Model (15-12-2026)
 
 - Document Object Model (DOM)
   - Define a estrutura lógica, forma de acesso e manipulação de documentos.
@@ -753,27 +732,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
         }
     ```
 
-- Fetch API
-  - Interface assíncrona baseada em Promises para obter recursos da rede
-  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
-  - Utilização básica:
-
-  ```javascript
-  fetch('http://localhost:8080/tasks')
-    .then(function(response) {
-      return response.json();
-    })
-    .then(function(tasks) {
-      console.log(JSON.stringify(tasks));
-    });
-  ```
-
 **Recursos**
 
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
+# Aula prática (17-12-2026)
 
+<!--
 # JavaScript no browser e Handlebars Layout(15-12-2025)
 
 - Exemplos na aplicação de tarefas
